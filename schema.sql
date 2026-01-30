@@ -1,0 +1,20 @@
+CREATE TABLE IF NOT EXISTS feedback (
+  id TEXT PRIMARY KEY,
+  title TEXT NOT NULL,
+  description TEXT,
+  category TEXT,
+  product TEXT,
+  channel TEXT,
+  date TEXT,
+  author TEXT,
+  views INTEGER DEFAULT 0,
+  replies INTEGER DEFAULT 0,
+  votes INTEGER DEFAULT 0,
+  recency_score INTEGER,
+  visibility_score INTEGER,
+  engagement_score INTEGER,
+  frequency_score INTEGER,
+  priority_score REAL,
+  priority_level TEXT,
+  sentiment TEXT
+);
